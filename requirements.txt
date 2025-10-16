@@ -1,0 +1,30 @@
+# FastAPI e servidor
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# Scraping
+selenium==4.17.2
+beautifulsoup4==4.12.3
+lxml==5.1.0
+webdriver-manager==4.0.1
+
+# Data processing
+pandas==2.2.0
+numpy==1.26.3
+
+# Utilities
+python-dotenv==1.0.1
+requests==2.31.0
+
+# Database (futuro)
+# supabase==2.3.0
+
+# Logging e monitoramento
+loguru==0.7.2
+
+# Timezone
+pytz==2024.1
+

@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: pncp-scraping-api
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: API_PORT
+        value: $PORT
+      - key: DOCS_PATH
+        value: ./docs
+      - key: CHROME_DRIVER_PATH
+        value: /usr/bin/chromedriver
+    disk:
+      name: pncp-data
+      mountPath: /app/docs
+      sizeGB: 1
