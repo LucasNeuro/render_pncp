@@ -38,6 +38,9 @@ RUN mkdir -p /app/docs/editais /app/docs/itens
 # Expose port
 EXPOSE 8000
 
+# Make start script executable
+RUN chmod +x start.sh
+
 # Run the application
-CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["./start.sh"]
 
